@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:E6F1FB,35:85B7EB,70:378ADD,100:0C447C&height=230&section=header&text=Yewon%20Kim&fontSize=68&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C%20%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC%20%EC%84%A4%EA%B3%84%ED%95%98%EA%B3%A0%2C%20%EC%82%AC%EB%9E%8C%EC%9D%98%20%EB%AA%A9%EC%86%8C%EB%A6%AC%EB%A5%BC%20%EB%93%A3%EC%8A%B5%EB%8B%88%EB%8B%A4&descSize=18&descAlignY=60&descAlign=50)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:E6F1FB,35:85B7EB,70:378ADD,100:0C447C&height=230&section=header&text=Yewon%20Kim&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C%20%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC%20%EC%84%A4%EA%B3%84%ED%95%98%EA%B3%A0%2C%20%EC%82%AC%EB%9E%8C%EC%9D%98%20%EB%AA%A9%EC%86%8C%EB%A6%AC%EB%A5%BC%20%EB%93%A3%EC%8A%B5%EB%8B%88%EB%8B%A4&descSize=18&descAlignY=60&descAlign=50)
 
 # 안녕하세요, 김예원입니다 🐬
 
