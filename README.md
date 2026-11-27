@@ -1,134 +1,160 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:1B2A4E,100:2F6B3F&height=200&section=header&text=nenongkim&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B7%BC%EA%B1%B0%EB%A1%9C%20%EA%B8%B0%ED%9A%8D%ED%95%98%EA%B3%A0%2C%20%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85%EC%9C%BC%EB%A1%9C%20%EA%B2%80%EC%A6%9D%ED%95%A9%EB%8B%88%EB%8B%A4&descAlignY=72&descSize=18)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:E6F1FB,35:85B7EB,70:378ADD,100:0C447C&height=230&section=header&text=Yewon%20Kim&fontSize=68&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C%20%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC%20%EC%84%A4%EA%B3%84%ED%95%98%EA%B3%A0%2C%20%EC%82%AC%EB%9E%8C%EC%9D%98%20%EB%AA%A9%EC%86%8C%EB%A6%AC%EB%A5%BC%20%EB%93%A3%EC%8A%B5%EB%8B%88%EB%8B%A4&descSize=18&descAlignY=60&descAlign=50)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&pause=1200&color=1B2A4E&center=true&vCenter=true&width=600&lines=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C%20%EA%B7%BC%EA%B1%B0%EB%A5%BC%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EA%B8%B0%ED%9A%8D%EC%9E%90;%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%B6%84%EC%84%9D%EB%B6%80%ED%84%B0%20%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84%C2%B7%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85%EA%B9%8C%EC%A7%80;%EC%82%AC%EC%9A%A9%EC%9E%90%20%ED%8F%89%EA%B0%80%EB%A1%9C%20%EA%B2%80%EC%A6%9D%ED%95%98%EB%8A%94%20%EA%B8%B0%ED%9A%8D%EC%9D%84%20%EC%A7%80%ED%96%A5%ED%95%A9%EB%8B%88%EB%8B%A4)](https://git.io/typing-svg)
+# 안녕하세요, 김예원입니다 🐬
 
-[![Email](https://img.shields.io/badge/Email-yewon.ashley%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yewon.ashley@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-nenongkim-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nenongkim)
-[![Demo](https://img.shields.io/badge/Live_Demo-%EC%A0%9C%EC%A3%BC%20%EB%A7%88%EC%BC%80%ED%8C%85%20%EC%BA%98%EB%A6%B0%EB%8D%94-2F6B3F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nenongkim.github.io/jeju-marketing-demo/)
-![Visitors](https://komarev.com/ghpvc/?username=nenongkim&style=for-the-badge&color=1B2A4E&label=VISITORS)
+**한남대학교 경영정보학과 · 빅데이터응용 복수전공**
+
+*데이터 기반 서비스 기획 · 데이터베이스 · 딥러닝 · 혼합현실*
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=500&size=18&pause=1500&color=0C447C&center=true&vCenter=true&width=620&lines=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C%20%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC%20%EC%84%A4%EA%B3%84%ED%95%98%EA%B3%A0%2C%20%EC%82%AC%EB%9E%8C%EC%9D%98%20%EB%AA%A9%EC%86%8C%EB%A6%AC%EB%A5%BC%20%EB%93%A3%EC%8A%B5%EB%8B%88%EB%8B%A4.%3B%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%B6%84%EC%84%9D%20%C2%B7%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%20%C2%B7%20%EB%94%A5%EB%9F%AC%EB%8B%9D%20%C2%B7%20%ED%98%BC%ED%95%A9%ED%98%84%EC%8B%A4%3B%EB%B0%B0%EC%9A%B4%20%EA%B8%B0%EC%88%A0%EC%9D%84%20%EC%82%AC%EB%9E%8C%EC%97%90%EA%B2%8C%20%ED%95%84%EC%9A%94%ED%95%9C%20%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%20%EC%97%B0%EA%B2%B0%ED%95%A9%EB%8B%88%EB%8B%A4.)](https://intro-nong.vercel.app/)
+
+[![Portfolio](https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-intro--nong.vercel.app-0C447C?style=flat-square&logo=vercel&logoColor=white)](https://intro-nong.vercel.app/)
+[![CV](https://img.shields.io/badge/%EC%9D%B4%EB%A0%A5%EC%84%9C%20PDF-378ADD?style=flat-square&logo=readdotcv&logoColor=white)](https://intro-nong.vercel.app/assets/cv-ko.pdf)
+[![Email](https://img.shields.io/badge/yewon.ashley@gmail.com-85B7EB?style=flat-square&logo=gmail&logoColor=0C447C)](mailto:yewon.ashley@gmail.com)
+[![GitHub](https://img.shields.io/badge/nenongkim-E6F1FB?style=flat-square&logo=github&logoColor=0C447C)](https://github.com/nenongkim)
 
 </div>
 
-<br/>
+---
 
-## 🙋‍♀️ About Me
+## 🧭 관심 분야
 
-> **"숫자로 문제를 정의하고, 화면으로 답을 그리고, 사용자에게 검증받습니다."**
+- 🌊 **데이터 기반 서비스 기획 및 비즈니스 분석** · 공공데이터와 설문·인터뷰로 문제를 정의하고 서비스의 방향을 설계합니다.
+- 🐚 **데이터베이스 설계 및 모델링** · ERD 설계와 SQL로 서비스의 뼈대를 만듭니다.
+- 🐬 **딥러닝 응용 (이미지 및 행동 분석)**
+- 🪸 **혼합현실 및 3차원 공간 복원**
 
-- 🎯 **서비스 기획 / PM**을 목표로, 공공데이터 분석 → 기획서·유스케이스 → 화면설계 → 프로토타입 → 사용자 평가까지 **한 사이클을 직접** 돌려 봅니다.
-- 📊 "느낌"이 아닌 **공식 통계와 표준**(관광 빅데이터, CAP·3GPP 경보 규격)을 근거로 의사결정 기준을 세웁니다.
-- 🧩 ERD·SQL·HTML/JS를 다룰 수 있어 **개발자와 같은 언어로 소통**하고, 아이디어를 바로 눌러 볼 수 있는 시연물로 만듭니다.
-- 📝 작업 과정과 한계를 **문서로 투명하게 남기는 것**을 중요하게 생각합니다. (출처 목록, 재현 스크립트, 검증 기록)
+## 🎓 학력
 
-<br/>
+- 🏫 **한남대학교 · 경영정보학과 학사 과정 (빅데이터응용 복수전공)**<br>
+  대전 · 2028.02 졸업 예정 · 복수전공 2026.03 –<br>
+  학점 **4.45 / 4.5**
 
-## 🚀 Projects
+## 🔬 연구 경력
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🏝️ 제주 비수기 상권 마케팅 캘린더</h3>
-      <p align="center">
-        <a href="https://github.com/nenongkim/jeju_marketing"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github" /></a>
-        <a href="https://nenongkim.github.io/jeju-marketing-demo/"><img src="https://img.shields.io/badge/Live_Demo-2F6B3F?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-      </p>
-      <p><b>2026 제주 관광 데이터 활용사례 공모전 출품작</b><br/>
-      소상공인이 공식 관광 통계로 우리 지역의 <b>비수기</b>를 확인하고, 홍보 제안 → 계획 작성 → 일정 → 실행 기록까지 이어 가는 프로토타입.</p>
-      <ul>
-        <li>제주관광빅데이터플랫폼 CSV 49종 수집 · 핵심 4종 분석 (계절지수, 고객군별 소비 구성)</li>
-        <li>프로젝트 정의서 · 유스케이스 · 화면설계서 · ERD(ERwin) · Oracle SQL 설계</li>
-        <li>사용자 평가 절차와 양식 설계, 평가용 데모를 GitHub Actions로 자동 배포</li>
-      </ul>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Planning-F5A623?style=flat-square" />
-        <img src="https://img.shields.io/badge/Data_Analysis-1B2A4E?style=flat-square" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/Oracle_SQL-F80000?style=flat-square&logo=oracle&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🚨 재난 경보음 데이터셋 구축</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Research-6C5CE7?style=flat-square" />
-        <img src="https://img.shields.io/badge/2026.11-gray?style=flat-square" />
-      </p>
-      <p><b>전 세계 재난 경보음을 모아 긴급도 기준으로 분류한 연구용 데이터셋</b><br/>
-      50여 개 사이트에서 원본 2,359개(106시간)를 수집하고, 선별·정제해 <b>57개국 1,057개, 46.5시간</b>의 최종 데이터셋으로 구축.</p>
-      <ul>
-        <li>국제 경보 표준 <b>CAP v1.2</b>(Urgency·Severity)와 <b>3GPP 휴대폰 재난경보 등급</b>에 맞춘 긴급도 분류 기준 설계</li>
-        <li>음향 지문으로 중복 제거, 사용등급(핵심·보조·대조군) 체계와 제거 복원 기록 관리</li>
-        <li>수집 자동화 스크립트(Python), 출처·라이선스 목록, 재현 절차 문서화</li>
-      </ul>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Dataset_Design-00B894?style=flat-square" />
-        <img src="https://img.shields.io/badge/Audio-FF7675?style=flat-square" />
-      </p>
-    </td>
-  </tr>
-</table>
+- 🛰️ **한국전자통신연구원(ETRI) · 연구연수생**<br>
+  공간미디어연구소 · 공간콘텐츠연구본부 · 공간지능연구실 · 대전 · 2026.07 – 2026.08<br>
+  혼합현실 기반 실내 공간 스캔 및 텍스처 페인팅 파이프라인 연구
+  - Meta Quest 3 스캔 기반 실내 공간 복원 및 객체 인식 파이프라인
+  - 3차원 텍스처 페인팅 모델 비교 실험 및 최적화
+  - 메시 품질 개선을 위한 바닥 평면 제거 로직 설계 및 검증
 
-<br/>
+## 📜 자격증
 
-## 🛠️ Skills
+| 자격 | 발급 기관 | 분야 | 취득 |
+| --- | --- | --- | --- |
+| 데이터분석 준전문가 (ADsP) | 한국데이터산업진흥원 | 데이터 분석 | 2026 |
+| SQL 개발자 (SQLD) | 한국데이터산업진흥원 | 데이터베이스 | 2026 |
+| 유통관리사 2급 | 대한상공회의소 | 경영 | 2026 |
+| AI 프롬프트 활용능력 (AI-POT) 1급 | 한국생산성본부 | AI | 2026 |
+
+## 🚀 프로젝트
+
+- 🏝️ **제주 비수기 상권 마케팅 캘린더** · 2026 제주 관광 데이터 활용사례 공모전 출품<br>
+  제주관광빅데이터플랫폼 통계로 소상공인이 비수기를 확인하고 홍보 계획·실행 기록까지 잇는 프로토타입<br>
+  프로젝트 정의서 · 유스케이스 · 화면설계서 · ERD(ERwin) · Oracle SQL · 사용자 평가 설계 · GitHub Actions 자동 배포<br>
+  [![Repo](https://img.shields.io/badge/Repository-0C447C?style=flat-square&logo=github&logoColor=white)](https://github.com/nenongkim/jeju_marketing)
+  [![Demo](https://img.shields.io/badge/Live_Demo-378ADD?style=flat-square&logo=googlechrome&logoColor=white)](https://nenongkim.github.io/jeju-marketing-demo/)
+- 🏠 **사용자 맞춤형 부동산 매물 매칭 · 추천 서비스 MoveValue** · 국토교통부 서비스 발굴 경연대회 · 2026 · 우수상<br>
+  가구 유형별 가중치를 반영한 매물 추천 로직 설계, 경쟁 서비스 시장 조사 및 발표 자료 구성
+- 🚨 **재난 경보음 데이터셋 구축** · 연구 프로젝트 · 2026<br>
+  50여 개 사이트에서 수집한 원본 2,359개를 선별·정제해 57개국 1,057개(46.5시간)의 연구용 데이터셋으로 구축<br>
+  국제 경보 표준 CAP v1.2와 3GPP 재난경보 등급에 맞춘 긴급도 분류 기준 설계 · Python 수집 자동화 · 출처·재현 절차 문서화
+- 🔑 **전세사기 문제 해결을 위한 부동산 서비스 프로토타입** · 한남대학교 SL 장기 프로젝트 · 2026<br>
+  청년층 맞춤형 매물 추천 플랫폼을 기반으로 전세사기 문제의 해결 방안 도출 및 프로토타입 제작
+- 🧁 **지역 소상공인 코스 추천 모바일 애플리케이션** · 한남대학교 Social Impact 장기 프로젝트 · 2026 · 최우수상<br>
+  대흥동·선화동 소상공인의 이야기를 기반으로 서비스 기획, 원도심 상권 격차 해소 방안 제안
+- 🌏 **글로벌 문화 학습 포트폴리오 프로젝트 기획 및 운영** · 한남대학교 교수학습혁신센터 · 2026<br>
+  설문 2회와 심층 인터뷰로 내국인·유학생 수요 분석, 1:1 혼합팀 6주 멘토링 프로그램 제안 → 2026-2학기 센터 프로그램으로 채택, 운영진으로 5개 팀 운영 중
+- 🚀 **모두의 창업 2기 · 2라운드 진출** · 중소벤처기업부 · 2026<br>
+  청년층 맞춤형 매물 추천 부동산 플랫폼 아이템 고도화
+
+## 🏆 수상
+
+### 교외
+
+- 🥇 **대상 · 사회공헌 아이디어 공모전** · 한국공항공사 · 2025<br>
+  공항 유휴 공간을 지역 팝업스토어, 청년 창업 부스, 예술 공연장으로 활용하는 방안 제안
+- 🥇 **금상 · 유성구민 아이디어 공모전** · 유성구 · 2025<br>
+  대전 공공자전거 타슈를 활용한 사용자 맞춤형 관광 코스 추천 서비스 기획
+- 🥈 **우수상 · 서비스 발굴 경연대회** · 국토교통부 · 2026<br>
+  가구 유형별 가중치를 반영한 부동산 매물 매칭·추천 서비스 MoveValue 기획
+- 🥉 **창의상 · 모두의 창업 대학리그** · 부산대학교 총장상 · 2026<br>
+  청년층을 위한 맞춤형 매물 추천 부동산 플랫폼 기획
+- 🥉 **장려상 · 대학(원)생 AX·피지컬 AI 기반 비즈니스모델 발굴 공모전** · 한국경영정보학회 · 2026<br>
+  2026년 추계학술대회 발표 · CNC 자동화 셀의 품목 전환을 돕는 AI 하드웨어 키트 '리핏셀 AI' 제안
+- 🥉 **장려상 · ERP 대학(원)생 아이디어 공모전** · 한국경영정보학회 · 2025<br>
+  2025년 춘계학술대회 발표 · AI 자세 감지로 비대면 회의 중 이상행동을 실시간 탐지하는 보안 애플리케이션 제안
+- 🥉 **장려상 · 영주시 제안 공모전** · 영주시 · 2025<br>
+  '선비의 도시' 홍보문구에 착안한 선비 키워드 관광 투어 코스 제안
+
+### 교내
+
+- 🥇 **대상 · 리빙랩 프로젝트** · 한남대학교 · 대전일자리경제진흥원 · 2025<br>
+  지역 베이커리 대상 4개월 현장 마케팅 프로젝트, 소비자 관점의 대안 제시 및 브랜드 굿즈 제작
+- 🥇 **금상 · AI데이터사이언스 인재양성 프로그램** · 한남대학교 스마트융합대학 · 2026<br>
+  청년층 맞춤형 매물 추천 부동산 플랫폼을 대회 성격에 맞게 재구성하여 출품
+- 🥈 **최우수상 · My AI 공모전** · 한남대학교 · 2026<br>
+  비콘 기반 캠퍼스 시설 신고·관리 모듈 설계 및 3차원 디지털 트윈 관제
+- 🥈 **최우수상 · Social Impact 장기 프로젝트** · 한남대학교 · 2026<br>
+  대흥동·선화동 소상공인의 이야기를 담은 코스 추천 모바일 애플리케이션 기획
+- 🥈 **최우수상 · 2026 캠퍼스혁신파크 대학생 아이디어 경진대회** · 한남대학교 캠퍼스혁신파크 · 2026<br>
+  입주기업과 재학생이 서로의 수요를 채우는 상생 구조 '한남 프로젝트 파트너스' 기획
+- 🥈 **최우수상 · CTL 프레젠테이션 경진대회** · 한남대학교 · 2026<br>
+  프로젝트 결과물의 구성과 전달력을 평가하는 교내 발표 경진대회
+- 🥈 **우수상 · 2026 대전창업One클럽 AI바이브코딩 아이디어경진대회** · 한남대학교 인문사회융합인재양성사업단 · 2026<br>
+  청년층 맞춤형 매물 추천 부동산 플랫폼을 재구성하여 출품 · 한국장학재단, 대전1인창조기업지원센터 후원
+- 🥈 **우수상 · 경영정보학과 학술제** · 한남대학교 · 2025<br>
+  비콘 기반 캠퍼스 시설 신고·관리 시스템의 설계 및 구현 결과 발표
+- 🥉 **장려상 · 창작 아이디어 경진대회** · 한남대학교 · 캠퍼스혁신파크 · 2025<br>
+  캠퍼스혁신파크 내 학생 인재 양성, 채용, 사업화 방안 제안
+
+## 🌱 활동
+
+- 🗣️ **HNU: GrowOn 학생교육패널** · 한남대학교 학생성장지원센터 · 2026<br>
+  경상대학 학생 대표로 교과·비교과 활동에 대한 재학생 의견 수렴 및 전달, 정보 소외 학생 지원 프로그램 기획
+- 🔍 **대학혁신지원사업 모니터링단** · 한남대학교 · 2026<br>
+  학생 관점에서 한 학기간 학과 프로그램 모니터링, 불편사항 발굴 및 개선 방안 제안
+- 🖥️ **시스템 모니터링단** · 한남대학교 · 2025<br>
+  학생 관점에서 한 학기간 교내 정보시스템 모니터링, 사용성 문제 발굴 및 개선 방안 제안
+
+## 🧰 기술 스택
+
+![Python](https://img.shields.io/badge/Python-0C447C?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-0C447C?style=flat-square&logo=r&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-378ADD?style=flat-square&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-378ADD?style=flat-square&logo=oracle&logoColor=white)
+![ERwin](https://img.shields.io/badge/ERwin_%2F_ERD-378ADD?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-85B7EB?style=flat-square&logo=html5&logoColor=0C447C)
+![CSS3](https://img.shields.io/badge/CSS3-85B7EB?style=flat-square&logo=css3&logoColor=0C447C)
+![JavaScript](https://img.shields.io/badge/JavaScript-85B7EB?style=flat-square&logo=javascript&logoColor=0C447C)
+![Figma](https://img.shields.io/badge/Figma-E6F1FB?style=flat-square&logo=figma&logoColor=0C447C)
+![Meta Quest](https://img.shields.io/badge/Meta_Quest_3-E6F1FB?style=flat-square&logo=meta&logoColor=0C447C)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-E6F1FB?style=flat-square&logo=githubactions&logoColor=0C447C)
+
+## 📈 GitHub
 
 <div align="center">
 
-**Planning & Design**
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=nenongkim&show_icons=true&hide_border=true&bg_color=E6F1FB&title_color=0C447C&text_color=0C447C&icon_color=378ADD&locale=kr" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nenongkim&layout=compact&hide_border=true&bg_color=E6F1FB&title_color=0C447C&text_color=0C447C&langs_count=6&locale=kr" />
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Use Case](https://img.shields.io/badge/Use_Case_%2F_%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84-F5A623?style=for-the-badge)
-![Mermaid](https://img.shields.io/badge/Mermaid-FF3670?style=for-the-badge&logo=mermaid&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-
-**Data**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![ERwin](https://img.shields.io/badge/ERwin_%2F_ERD-1B2A4E?style=for-the-badge)
-![Public Data](https://img.shields.io/badge/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%B6%84%EC%84%9D-2F6B3F?style=for-the-badge)
-
-**Prototype & Deploy**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+<img src="https://streak-stats.demolab.com?user=nenongkim&hide_border=true&background=E6F1FB&ring=0C447C&fire=378ADD&currStreakNum=0C447C&sideNums=0C447C&currStreakLabel=378ADD&sideLabels=0C447C&dates=85B7EB&locale=ko" />
 
 </div>
 
-<br/>
+## 🌊 하고 싶은 일
 
-## 📈 GitHub Stats
+> 데이터로 서비스의 방향을 설계하는 사람이 되기<br>
+> 데이터베이스와 딥러닝, 혼합현실까지, 배운 기술을 실제 문제 해결에 연결하기<br>
+> 공간과 사람을 잇는 기술로 세상과 소통하기
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nenongkim&show_icons=true&theme=default&hide_border=true&title_color=1B2A4E&icon_color=2F6B3F&locale=kr" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nenongkim&layout=compact&hide_border=true&title_color=1B2A4E&langs_count=6&locale=kr" />
+*다음 목적지는 아직 정해지지 않았습니다. 다음은 어디로? 🐬*
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=nenongkim&hide_border=true&ring=2F6B3F&fire=F5A623&currStreakLabel=1B2A4E&locale=ko" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nenongkim&bg_color=ffffff&color=1B2A4E&line=2F6B3F&point=F5A623&area=true&hide_border=true" width="92%" />
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0C447C,50:378ADD,100:85B7EB&height=120&section=footer)
 
 </div>
-
-<br/>
-
-## 📮 Contact
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/yewon.ashley%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yewon.ashley@gmail.com)
-
-기획·데이터·협업 제안은 언제든 메일로 연락 주세요.
-
-</div>
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2F6B3F,100:1B2A4E&height=120&section=footer)
