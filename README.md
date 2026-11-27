@@ -153,7 +153,13 @@
 
 <div align="center">
 
-*다음 목적지는 아직 정해지지 않았습니다. 다음은 어디로? 🐬*
+<br>
+
+### 다음은 어디로? 🐬
+
+<sub>다음 목적지는 아직 정해지지 않았습니다.</sub>
+
+<br>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0C447C,50:378ADD,100:85B7EB&height=120&section=footer)
 
