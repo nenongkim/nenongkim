@@ -10,10 +10,10 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=500&size=18&pause=1500&color=0C447C&center=true&vCenter=true&width=620&lines=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C%20%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC%20%EC%84%A4%EA%B3%84%ED%95%98%EA%B3%A0%2C%20%EC%82%AC%EB%9E%8C%EC%9D%98%20%EB%AA%A9%EC%86%8C%EB%A6%AC%EB%A5%BC%20%EB%93%A3%EC%8A%B5%EB%8B%88%EB%8B%A4.%3B%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%B6%84%EC%84%9D%20%C2%B7%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%20%C2%B7%20%EB%94%A5%EB%9F%AC%EB%8B%9D%20%C2%B7%20%ED%98%BC%ED%95%A9%ED%98%84%EC%8B%A4%3B%EB%B0%B0%EC%9A%B4%20%EA%B8%B0%EC%88%A0%EC%9D%84%20%EC%82%AC%EB%9E%8C%EC%97%90%EA%B2%8C%20%ED%95%84%EC%9A%94%ED%95%9C%20%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%20%EC%97%B0%EA%B2%B0%ED%95%A9%EB%8B%88%EB%8B%A4.)](https://intro-nong.vercel.app/)
 
-[![Portfolio](https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-intro--nong.vercel.app-0C447C?style=flat-square&logo=vercel&logoColor=white)](https://intro-nong.vercel.app/)
-[![CV](https://img.shields.io/badge/%EC%9D%B4%EB%A0%A5%EC%84%9C%20PDF-378ADD?style=flat-square&logo=readdotcv&logoColor=white)](https://intro-nong.vercel.app/assets/cv-ko.pdf)
-[![Email](https://img.shields.io/badge/yewon.ashley@gmail.com-85B7EB?style=flat-square&logo=gmail&logoColor=0C447C)](mailto:yewon.ashley@gmail.com)
-[![GitHub](https://img.shields.io/badge/nenongkim-E6F1FB?style=flat-square&logo=github&logoColor=0C447C)](https://github.com/nenongkim)
+[![Portfolio](assets/badges/portfolio.svg)](https://intro-nong.vercel.app/)
+[![CV](assets/badges/cv.svg)](https://intro-nong.vercel.app/assets/cv-ko.pdf)
+[![Email](assets/badges/email.svg)](mailto:yewon.ashley@gmail.com)
+[![GitHub](assets/badges/github.svg)](https://github.com/nenongkim)
 
 </div>
 
@@ -55,8 +55,8 @@
 - 🏝️ **제주 비수기 상권 마케팅 캘린더** · 2026 제주 관광 데이터 활용사례 공모전 출품<br>
   제주관광빅데이터플랫폼 통계로 소상공인이 비수기를 확인하고 홍보 계획·실행 기록까지 잇는 프로토타입<br>
   프로젝트 정의서 · 유스케이스 · 화면설계서 · ERD(ERwin) · Oracle SQL · 사용자 평가 설계 · GitHub Actions 자동 배포<br>
-  [![Repo](https://img.shields.io/badge/Repository-0C447C?style=flat-square&logo=github&logoColor=white)](https://github.com/nenongkim/jeju_marketing)
-  [![Demo](https://img.shields.io/badge/Live_Demo-378ADD?style=flat-square&logo=googlechrome&logoColor=white)](https://nenongkim.github.io/jeju-marketing-demo/)
+  [![Repo](assets/badges/repo.svg)](https://github.com/nenongkim/jeju_marketing)
+  [![Demo](assets/badges/demo.svg)](https://nenongkim.github.io/jeju-marketing-demo/)
 - 🏠 **사용자 맞춤형 부동산 매물 매칭 · 추천 서비스 MoveValue** · 국토교통부 서비스 발굴 경연대회 · 2026 · 우수상<br>
   가구 유형별 가중치를 반영한 매물 추천 로직 설계, 경쟁 서비스 시장 조사 및 발표 자료 구성
 - 🚨 **재난 경보음 데이터셋 구축** · 연구 프로젝트 · 2026<br>
@@ -122,17 +122,17 @@
 
 ## 🧰 기술 스택
 
-![Python](https://img.shields.io/badge/Python-0C447C?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-0C447C?style=flat-square&logo=r&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-378ADD?style=flat-square&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-378ADD?style=flat-square&logo=oracle&logoColor=white)
-![ERwin](https://img.shields.io/badge/ERwin_%2F_ERD-378ADD?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-85B7EB?style=flat-square&logo=html5&logoColor=0C447C)
-![CSS3](https://img.shields.io/badge/CSS3-85B7EB?style=flat-square&logo=css3&logoColor=0C447C)
-![JavaScript](https://img.shields.io/badge/JavaScript-85B7EB?style=flat-square&logo=javascript&logoColor=0C447C)
-![Figma](https://img.shields.io/badge/Figma-E6F1FB?style=flat-square&logo=figma&logoColor=0C447C)
-![Meta Quest](https://img.shields.io/badge/Meta_Quest_3-E6F1FB?style=flat-square&logo=meta&logoColor=0C447C)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-E6F1FB?style=flat-square&logo=githubactions&logoColor=0C447C)
+![Python](assets/badges/python.svg)
+![R](assets/badges/r.svg)
+![MySQL](assets/badges/mysql.svg)
+![Oracle](assets/badges/oracle.svg)
+![ERwin](assets/badges/erwin.svg)
+![HTML5](assets/badges/html5.svg)
+![CSS3](assets/badges/css3.svg)
+![JavaScript](assets/badges/javascript.svg)
+![Figma](assets/badges/figma.svg)
+![Meta Quest](assets/badges/meta-quest.svg)
+![GitHub Actions](assets/badges/github-actions.svg)
 
 ## 📈 GitHub
 
