@@ -157,8 +157,12 @@
 
 <div align="center">
 
+<!-- github-readme-stats.vercel.app 공식 배포가 DEPLOYMENT_PAUSED(2026-12-29) 상태라 summary-cards로 대체. 복구되면 아래 주석 블록으로 되돌리면 됨.
 <img height="160" src="https://github-readme-stats.vercel.app/api?username=nenongkim&show_icons=true&hide_border=true&bg_color=E6F1FB&title_color=0C447C&text_color=0C447C&icon_color=378ADD&locale=kr" />
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nenongkim&layout=compact&hide_border=true&bg_color=E6F1FB&title_color=0C447C&text_color=0C447C&langs_count=6&locale=kr" />
+-->
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nenongkim&theme=default" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nenongkim&theme=default" />
 
 <img src="https://streak-stats.demolab.com?user=nenongkim&hide_border=true&background=E6F1FB&ring=0C447C&fire=378ADD&currStreakNum=0C447C&sideNums=0C447C&currStreakLabel=378ADD&sideLabels=0C447C&dates=85B7EB&locale=ko" />
 
